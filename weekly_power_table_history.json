@@ -418,5 +418,145 @@
     "Total_Cat_Wins": 57,
     "Total_Cat_Losses": 60,
     "Total_Cat_Draws": 0
+  },
+  {
+    "Week": 4,
+    "Team": "Maccabi Heat Haifa",
+    "Matchup_Wins": 12,
+    "Matchup_Losses": 1,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 83,
+    "Total_Cat_Losses": 32,
+    "Total_Cat_Draws": 2
+  },
+  {
+    "Week": 4,
+    "Team": "Dirk Dirk",
+    "Matchup_Wins": 5,
+    "Matchup_Losses": 8,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 55,
+    "Total_Cat_Losses": 60,
+    "Total_Cat_Draws": 2
+  },
+  {
+    "Week": 4,
+    "Team": "Baked Zucchini\u2019s",
+    "Matchup_Wins": 10,
+    "Matchup_Losses": 3,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 75,
+    "Total_Cat_Losses": 42,
+    "Total_Cat_Draws": 0
+  },
+  {
+    "Week": 4,
+    "Team": "Why Not",
+    "Matchup_Wins": 4,
+    "Matchup_Losses": 8,
+    "Matchup_Draws": 1,
+    "Total_Cat_Wins": 48,
+    "Total_Cat_Losses": 66,
+    "Total_Cat_Draws": 3
+  },
+  {
+    "Week": 4,
+    "Team": "Cleveland Rocks!",
+    "Matchup_Wins": 3,
+    "Matchup_Losses": 9,
+    "Matchup_Draws": 1,
+    "Total_Cat_Wins": 46,
+    "Total_Cat_Losses": 70,
+    "Total_Cat_Draws": 1
+  },
+  {
+    "Week": 4,
+    "Team": "Foxy Fox",
+    "Matchup_Wins": 7,
+    "Matchup_Losses": 6,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 56,
+    "Total_Cat_Losses": 61,
+    "Total_Cat_Draws": 0
+  },
+  {
+    "Week": 4,
+    "Team": "Clowney Nico",
+    "Matchup_Wins": 9,
+    "Matchup_Losses": 4,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 67,
+    "Total_Cat_Losses": 50,
+    "Total_Cat_Draws": 0
+  },
+  {
+    "Week": 4,
+    "Team": "James of Thrones",
+    "Matchup_Wins": 2,
+    "Matchup_Losses": 11,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 40,
+    "Total_Cat_Losses": 76,
+    "Total_Cat_Draws": 1
+  },
+  {
+    "Week": 4,
+    "Team": "Kligers",
+    "Matchup_Wins": 8,
+    "Matchup_Losses": 5,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 63,
+    "Total_Cat_Losses": 54,
+    "Total_Cat_Draws": 0
+  },
+  {
+    "Week": 4,
+    "Team": "Sektzia Shefel",
+    "Matchup_Wins": 0,
+    "Matchup_Losses": 13,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 40,
+    "Total_Cat_Losses": 76,
+    "Total_Cat_Draws": 1
+  },
+  {
+    "Week": 4,
+    "Team": "SeGA Statums",
+    "Matchup_Wins": 2,
+    "Matchup_Losses": 11,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 39,
+    "Total_Cat_Losses": 77,
+    "Total_Cat_Draws": 1
+  },
+  {
+    "Week": 4,
+    "Team": "The Glove",
+    "Matchup_Wins": 10,
+    "Matchup_Losses": 2,
+    "Matchup_Draws": 1,
+    "Total_Cat_Wins": 73,
+    "Total_Cat_Losses": 43,
+    "Total_Cat_Draws": 1
+  },
+  {
+    "Week": 4,
+    "Team": "Uncle Drew",
+    "Matchup_Wins": 6,
+    "Matchup_Losses": 6,
+    "Matchup_Draws": 1,
+    "Total_Cat_Wins": 55,
+    "Total_Cat_Losses": 58,
+    "Total_Cat_Draws": 4
+  },
+  {
+    "Week": 4,
+    "Team": "Werder bremen",
+    "Matchup_Wins": 11,
+    "Matchup_Losses": 2,
+    "Matchup_Draws": 0,
+    "Total_Cat_Wins": 71,
+    "Total_Cat_Losses": 46,
+    "Total_Cat_Draws": 0
   }
 ]
