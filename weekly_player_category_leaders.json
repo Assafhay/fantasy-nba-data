@@ -3,13 +3,14 @@
     "league_id": "14625",
     "league_name": "Domination League",
     "season": "2026",
-    "generated_at": "2026-11-16T08:46:11.524609Z",
+    "generated_at": "2026-11-23T10:18:58.026732Z",
     "source": "Yahoo pages (league sync bookmarklet) + season-total snapshots",
     "player_source": {
       "1": "snapshots (all players)",
       "2": "snapshots (all players)",
       "3": "snapshots (all players)",
-      "4": "snapshots (all players)"
+      "4": "snapshots (all players)",
+      "5": "snapshots (all players)"
     }
   },
   "weeks": {
@@ -4646,6 +4647,1163 @@
           "name": "Anthony Davis",
           "team": "WAS",
           "rating": 14.063850602622601
+        }
+      ]
+    },
+    "5": {
+      "FG%": [
+        {
+          "player_id": 10579,
+          "name": "Aday Mara",
+          "team": "OKC",
+          "position": "C",
+          "gp": 2,
+          "totals": {
+            "FGM": 15.0,
+            "FGA": 21.0,
+            "FTM": 2.0,
+            "FTA": 4.0,
+            "3PTM": 0.0,
+            "PTS": 32.0,
+            "REB": 22.0,
+            "AST": 10.0,
+            "ST": 0.0,
+            "BLK": 3.0,
+            "TO": 2.0
+          },
+          "fg_pct": 0.7142857142857143,
+          "ft_pct": 0.5,
+          "per_game": {
+            "FGM_per_g": 7.5,
+            "FGA_per_g": 10.5,
+            "FTM_per_g": 1.0,
+            "FTA_per_g": 2.0,
+            "3PTM_per_g": 0.0,
+            "PTS_per_g": 16.0,
+            "REB_per_g": 11.0,
+            "AST_per_g": 5.0,
+            "ST_per_g": 0.0,
+            "BLK_per_g": 1.5,
+            "TO_per_g": 1.0
+          },
+          "fantasy_teams": [
+            "The Glove"
+          ],
+          "value": 0.7142857142857143,
+          "type": "percentage",
+          "star_count": 1
+        },
+        {
+          "player_id": 10108,
+          "name": "Amen Thompson",
+          "team": "HOU",
+          "position": "PG, SG",
+          "gp": 2,
+          "totals": {
+            "FGM": 16.0,
+            "FGA": 23.0,
+            "FTM": 5.0,
+            "FTA": 10.0,
+            "3PTM": 0.0,
+            "PTS": 37.0,
+            "REB": 15.0,
+            "AST": 3.0,
+            "ST": 2.0,
+            "BLK": 1.0,
+            "TO": 5.0
+          },
+          "fg_pct": 0.6956521739130435,
+          "ft_pct": 0.5,
+          "per_game": {
+            "FGM_per_g": 8.0,
+            "FGA_per_g": 11.5,
+            "FTM_per_g": 2.5,
+            "FTA_per_g": 5.0,
+            "3PTM_per_g": 0.0,
+            "PTS_per_g": 18.5,
+            "REB_per_g": 7.5,
+            "AST_per_g": 1.5,
+            "ST_per_g": 1.0,
+            "BLK_per_g": 0.5,
+            "TO_per_g": 2.5
+          },
+          "fantasy_teams": [
+            "Sektzia Shefel"
+          ],
+          "value": 0.6956521739130435,
+          "type": "percentage",
+          "star_count": 0
+        },
+        {
+          "player_id": 5185,
+          "name": "Giannis Antetokounmpo",
+          "team": "MIA",
+          "position": "PF, C",
+          "gp": 2,
+          "totals": {
+            "FGM": 15.0,
+            "FGA": 22.0,
+            "FTM": 17.0,
+            "FTA": 22.0,
+            "3PTM": 0.0,
+            "PTS": 47.0,
+            "REB": 27.0,
+            "AST": 15.0,
+            "ST": 2.0,
+            "BLK": 4.0,
+            "TO": 3.0
+          },
+          "fg_pct": 0.6818181818181818,
+          "ft_pct": 0.7727272727272727,
+          "per_game": {
+            "FGM_per_g": 7.5,
+            "FGA_per_g": 11.0,
+            "FTM_per_g": 8.5,
+            "FTA_per_g": 11.0,
+            "3PTM_per_g": 0.0,
+            "PTS_per_g": 23.5,
+            "REB_per_g": 13.5,
+            "AST_per_g": 7.5,
+            "ST_per_g": 1.0,
+            "BLK_per_g": 2.0,
+            "TO_per_g": 1.5
+          },
+          "fantasy_teams": [
+            "Werder bremen"
+          ],
+          "value": 0.6818181818181818,
+          "type": "percentage",
+          "star_count": 0
+        }
+      ],
+      "FT%": [
+        {
+          "player_id": 6167,
+          "name": "Darius Garland",
+          "team": "LAC",
+          "position": "PG",
+          "gp": 3,
+          "totals": {
+            "FGM": 18.0,
+            "FGA": 42.0,
+            "FTM": 16.0,
+            "FTA": 16.0,
+            "3PTM": 7.0,
+            "PTS": 59.0,
+            "REB": 4.0,
+            "AST": 14.0,
+            "ST": 3.0,
+            "BLK": 4.0,
+            "TO": 5.0
+          },
+          "fg_pct": 0.42857142857142855,
+          "ft_pct": 1.0,
+          "per_game": {
+            "FGM_per_g": 6.0,
+            "FGA_per_g": 14.0,
+            "FTM_per_g": 5.333333333333333,
+            "FTA_per_g": 5.333333333333333,
+            "3PTM_per_g": 2.3333333333333335,
+            "PTS_per_g": 19.666666666666668,
+            "REB_per_g": 1.3333333333333333,
+            "AST_per_g": 4.666666666666667,
+            "ST_per_g": 1.0,
+            "BLK_per_g": 1.3333333333333333,
+            "TO_per_g": 1.6666666666666667
+          },
+          "fantasy_teams": [
+            "Baked Zucchini\u2019s"
+          ],
+          "value": 1.0,
+          "type": "percentage",
+          "star_count": 1
+        },
+        {
+          "player_id": 10592,
+          "name": "Cameron Boozer",
+          "team": "MEM",
+          "position": "PF, C",
+          "gp": 3,
+          "totals": {
+            "FGM": 21.0,
+            "FGA": 36.0,
+            "FTM": 13.0,
+            "FTA": 13.0,
+            "3PTM": 8.0,
+            "PTS": 63.0,
+            "REB": 21.0,
+            "AST": 17.0,
+            "ST": 4.0,
+            "BLK": 3.0,
+            "TO": 9.0
+          },
+          "fg_pct": 0.5833333333333334,
+          "ft_pct": 1.0,
+          "per_game": {
+            "FGM_per_g": 7.0,
+            "FGA_per_g": 12.0,
+            "FTM_per_g": 4.333333333333333,
+            "FTA_per_g": 4.333333333333333,
+            "3PTM_per_g": 2.6666666666666665,
+            "PTS_per_g": 21.0,
+            "REB_per_g": 7.0,
+            "AST_per_g": 5.666666666666667,
+            "ST_per_g": 1.3333333333333333,
+            "BLK_per_g": 1.0,
+            "TO_per_g": 3.0
+          },
+          "fantasy_teams": [
+            "Sektzia Shefel"
+          ],
+          "value": 1.0,
+          "type": "percentage",
+          "star_count": 2
+        },
+        {
+          "player_id": 4563,
+          "name": "James Harden",
+          "team": "CLE",
+          "position": "PG, SG",
+          "gp": 3,
+          "totals": {
+            "FGM": 22.0,
+            "FGA": 46.0,
+            "FTM": 18.0,
+            "FTA": 19.0,
+            "3PTM": 12.0,
+            "PTS": 74.0,
+            "REB": 16.0,
+            "AST": 25.0,
+            "ST": 2.0,
+            "BLK": 1.0,
+            "TO": 7.0
+          },
+          "fg_pct": 0.4782608695652174,
+          "ft_pct": 0.9473684210526315,
+          "per_game": {
+            "FGM_per_g": 7.333333333333333,
+            "FGA_per_g": 15.333333333333334,
+            "FTM_per_g": 6.0,
+            "FTA_per_g": 6.333333333333333,
+            "3PTM_per_g": 4.0,
+            "PTS_per_g": 24.666666666666668,
+            "REB_per_g": 5.333333333333333,
+            "AST_per_g": 8.333333333333334,
+            "ST_per_g": 0.6666666666666666,
+            "BLK_per_g": 0.3333333333333333,
+            "TO_per_g": 2.3333333333333335
+          },
+          "fantasy_teams": [
+            "Cleveland Rocks!"
+          ],
+          "value": 0.9473684210526315,
+          "type": "percentage",
+          "star_count": 0
+        }
+      ],
+      "3PTM": [
+        {
+          "player_id": 6058,
+          "name": "Svi Mykhailiuk",
+          "team": "UTA",
+          "position": "SG, SF",
+          "gp": 4,
+          "totals": {
+            "FGM": 23.0,
+            "FGA": 46.0,
+            "FTM": 8.0,
+            "FTA": 9.0,
+            "3PTM": 19.0,
+            "PTS": 73.0,
+            "REB": 22.0,
+            "AST": 15.0,
+            "ST": 3.0,
+            "BLK": 0.0,
+            "TO": 11.0
+          },
+          "fg_pct": 0.5,
+          "ft_pct": 0.8888888888888888,
+          "per_game": {
+            "FGM_per_g": 5.75,
+            "FGA_per_g": 11.5,
+            "FTM_per_g": 2.0,
+            "FTA_per_g": 2.25,
+            "3PTM_per_g": 4.75,
+            "PTS_per_g": 18.25,
+            "REB_per_g": 5.5,
+            "AST_per_g": 3.75,
+            "ST_per_g": 0.75,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 2.75
+          },
+          "fantasy_teams": [],
+          "value": 19.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 6422,
+          "name": "Desmond Bane",
+          "team": "ORL",
+          "position": "SG, SF",
+          "gp": 4,
+          "totals": {
+            "FGM": 27.0,
+            "FGA": 53.0,
+            "FTM": 5.0,
+            "FTA": 5.0,
+            "3PTM": 18.0,
+            "PTS": 77.0,
+            "REB": 14.0,
+            "AST": 16.0,
+            "ST": 8.0,
+            "BLK": 1.0,
+            "TO": 5.0
+          },
+          "fg_pct": 0.5094339622641509,
+          "ft_pct": 1.0,
+          "per_game": {
+            "FGM_per_g": 6.75,
+            "FGA_per_g": 13.25,
+            "FTM_per_g": 1.25,
+            "FTA_per_g": 1.25,
+            "3PTM_per_g": 4.5,
+            "PTS_per_g": 19.25,
+            "REB_per_g": 3.5,
+            "AST_per_g": 4.0,
+            "ST_per_g": 2.0,
+            "BLK_per_g": 0.25,
+            "TO_per_g": 1.25
+          },
+          "fantasy_teams": [
+            "Maccabi Heat Haifa"
+          ],
+          "value": 18.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 5637,
+          "name": "Buddy Hield",
+          "team": "CHI",
+          "position": "SG, SF",
+          "gp": 4,
+          "totals": {
+            "FGM": 24.0,
+            "FGA": 45.0,
+            "FTM": 1.0,
+            "FTA": 1.0,
+            "3PTM": 16.0,
+            "PTS": 65.0,
+            "REB": 16.0,
+            "AST": 10.0,
+            "ST": 2.0,
+            "BLK": 0.0,
+            "TO": 5.0
+          },
+          "fg_pct": 0.5333333333333333,
+          "ft_pct": 1.0,
+          "per_game": {
+            "FGM_per_g": 6.0,
+            "FGA_per_g": 11.25,
+            "FTM_per_g": 0.25,
+            "FTA_per_g": 0.25,
+            "3PTM_per_g": 4.0,
+            "PTS_per_g": 16.25,
+            "REB_per_g": 4.0,
+            "AST_per_g": 2.5,
+            "ST_per_g": 0.5,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 1.25
+          },
+          "fantasy_teams": [
+            "Baked Zucchini\u2019s"
+          ],
+          "value": 16.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "PTS": [
+        {
+          "player_id": 5352,
+          "name": "Nikola Joki\u0107",
+          "team": "DEN",
+          "position": "C",
+          "gp": 4,
+          "totals": {
+            "FGM": 45.0,
+            "FGA": 75.0,
+            "FTM": 17.0,
+            "FTA": 19.0,
+            "3PTM": 8.0,
+            "PTS": 115.0,
+            "REB": 48.0,
+            "AST": 38.0,
+            "ST": 2.0,
+            "BLK": 3.0,
+            "TO": 16.0
+          },
+          "fg_pct": 0.6,
+          "ft_pct": 0.8947368421052632,
+          "per_game": {
+            "FGM_per_g": 11.25,
+            "FGA_per_g": 18.75,
+            "FTM_per_g": 4.25,
+            "FTA_per_g": 4.75,
+            "3PTM_per_g": 2.0,
+            "PTS_per_g": 28.75,
+            "REB_per_g": 12.0,
+            "AST_per_g": 9.5,
+            "ST_per_g": 0.5,
+            "BLK_per_g": 0.75,
+            "TO_per_g": 4.0
+          },
+          "fantasy_teams": [
+            "Kligers"
+          ],
+          "value": 115.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 5638,
+          "name": "Jamal Murray",
+          "team": "DEN",
+          "position": "PG",
+          "gp": 4,
+          "totals": {
+            "FGM": 33.0,
+            "FGA": 66.0,
+            "FTM": 32.0,
+            "FTA": 34.0,
+            "3PTM": 10.0,
+            "PTS": 108.0,
+            "REB": 18.0,
+            "AST": 20.0,
+            "ST": 9.0,
+            "BLK": 4.0,
+            "TO": 10.0
+          },
+          "fg_pct": 0.5,
+          "ft_pct": 0.9411764705882353,
+          "per_game": {
+            "FGM_per_g": 8.25,
+            "FGA_per_g": 16.5,
+            "FTM_per_g": 8.0,
+            "FTA_per_g": 8.5,
+            "3PTM_per_g": 2.5,
+            "PTS_per_g": 27.0,
+            "REB_per_g": 4.5,
+            "AST_per_g": 5.0,
+            "ST_per_g": 2.25,
+            "BLK_per_g": 1.0,
+            "TO_per_g": 2.5
+          },
+          "fantasy_teams": [
+            "SeGA Statums"
+          ],
+          "value": 108.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 10094,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "position": "C",
+          "gp": 3,
+          "totals": {
+            "FGM": 44.0,
+            "FGA": 78.0,
+            "FTM": 11.0,
+            "FTA": 12.0,
+            "3PTM": 8.0,
+            "PTS": 107.0,
+            "REB": 47.0,
+            "AST": 8.0,
+            "ST": 6.0,
+            "BLK": 7.0,
+            "TO": 9.0
+          },
+          "fg_pct": 0.5641025641025641,
+          "ft_pct": 0.9166666666666666,
+          "per_game": {
+            "FGM_per_g": 14.666666666666666,
+            "FGA_per_g": 26.0,
+            "FTM_per_g": 3.6666666666666665,
+            "FTA_per_g": 4.0,
+            "3PTM_per_g": 2.6666666666666665,
+            "PTS_per_g": 35.666666666666664,
+            "REB_per_g": 15.666666666666666,
+            "AST_per_g": 2.6666666666666665,
+            "ST_per_g": 2.0,
+            "BLK_per_g": 2.3333333333333335,
+            "TO_per_g": 3.0
+          },
+          "fantasy_teams": [
+            "Maccabi Heat Haifa"
+          ],
+          "value": 107.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "REB": [
+        {
+          "player_id": 5352,
+          "name": "Nikola Joki\u0107",
+          "team": "DEN",
+          "position": "C",
+          "gp": 4,
+          "totals": {
+            "FGM": 45.0,
+            "FGA": 75.0,
+            "FTM": 17.0,
+            "FTA": 19.0,
+            "3PTM": 8.0,
+            "PTS": 115.0,
+            "REB": 48.0,
+            "AST": 38.0,
+            "ST": 2.0,
+            "BLK": 3.0,
+            "TO": 16.0
+          },
+          "fg_pct": 0.6,
+          "ft_pct": 0.8947368421052632,
+          "per_game": {
+            "FGM_per_g": 11.25,
+            "FGA_per_g": 18.75,
+            "FTM_per_g": 4.25,
+            "FTA_per_g": 4.75,
+            "3PTM_per_g": 2.0,
+            "PTS_per_g": 28.75,
+            "REB_per_g": 12.0,
+            "AST_per_g": 9.5,
+            "ST_per_g": 0.5,
+            "BLK_per_g": 0.75,
+            "TO_per_g": 4.0
+          },
+          "fantasy_teams": [
+            "Kligers"
+          ],
+          "value": 48.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 10285,
+          "name": "Donovan Clingan",
+          "team": "POR",
+          "position": "C",
+          "gp": 4,
+          "totals": {
+            "FGM": 22.0,
+            "FGA": 35.0,
+            "FTM": 4.0,
+            "FTA": 8.0,
+            "3PTM": 3.0,
+            "PTS": 51.0,
+            "REB": 48.0,
+            "AST": 12.0,
+            "ST": 4.0,
+            "BLK": 8.0,
+            "TO": 7.0
+          },
+          "fg_pct": 0.6285714285714286,
+          "ft_pct": 0.5,
+          "per_game": {
+            "FGM_per_g": 5.5,
+            "FGA_per_g": 8.75,
+            "FTM_per_g": 1.0,
+            "FTA_per_g": 2.0,
+            "3PTM_per_g": 0.75,
+            "PTS_per_g": 12.75,
+            "REB_per_g": 12.0,
+            "AST_per_g": 3.0,
+            "ST_per_g": 1.0,
+            "BLK_per_g": 2.0,
+            "TO_per_g": 1.75
+          },
+          "fantasy_teams": [
+            "Why Not"
+          ],
+          "value": 48.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 10094,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "position": "C",
+          "gp": 3,
+          "totals": {
+            "FGM": 44.0,
+            "FGA": 78.0,
+            "FTM": 11.0,
+            "FTA": 12.0,
+            "3PTM": 8.0,
+            "PTS": 107.0,
+            "REB": 47.0,
+            "AST": 8.0,
+            "ST": 6.0,
+            "BLK": 7.0,
+            "TO": 9.0
+          },
+          "fg_pct": 0.5641025641025641,
+          "ft_pct": 0.9166666666666666,
+          "per_game": {
+            "FGM_per_g": 14.666666666666666,
+            "FGA_per_g": 26.0,
+            "FTM_per_g": 3.6666666666666665,
+            "FTA_per_g": 4.0,
+            "3PTM_per_g": 2.6666666666666665,
+            "PTS_per_g": 35.666666666666664,
+            "REB_per_g": 15.666666666666666,
+            "AST_per_g": 2.6666666666666665,
+            "ST_per_g": 2.0,
+            "BLK_per_g": 2.3333333333333335,
+            "TO_per_g": 3.0
+          },
+          "fantasy_teams": [
+            "Maccabi Heat Haifa"
+          ],
+          "value": 47.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "AST": [
+        {
+          "player_id": 6548,
+          "name": "Josh Giddey",
+          "team": "CHI",
+          "position": "PG, SG",
+          "gp": 4,
+          "totals": {
+            "FGM": 20.0,
+            "FGA": 40.0,
+            "FTM": 3.0,
+            "FTA": 5.0,
+            "3PTM": 4.0,
+            "PTS": 47.0,
+            "REB": 38.0,
+            "AST": 46.0,
+            "ST": 1.0,
+            "BLK": 2.0,
+            "TO": 17.0
+          },
+          "fg_pct": 0.5,
+          "ft_pct": 0.6,
+          "per_game": {
+            "FGM_per_g": 5.0,
+            "FGA_per_g": 10.0,
+            "FTM_per_g": 0.75,
+            "FTA_per_g": 1.25,
+            "3PTM_per_g": 1.0,
+            "PTS_per_g": 11.75,
+            "REB_per_g": 9.5,
+            "AST_per_g": 11.5,
+            "ST_per_g": 0.25,
+            "BLK_per_g": 0.5,
+            "TO_per_g": 4.25
+          },
+          "fantasy_teams": [
+            "Foxy Fox"
+          ],
+          "value": 46.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 5352,
+          "name": "Nikola Joki\u0107",
+          "team": "DEN",
+          "position": "C",
+          "gp": 4,
+          "totals": {
+            "FGM": 45.0,
+            "FGA": 75.0,
+            "FTM": 17.0,
+            "FTA": 19.0,
+            "3PTM": 8.0,
+            "PTS": 115.0,
+            "REB": 48.0,
+            "AST": 38.0,
+            "ST": 2.0,
+            "BLK": 3.0,
+            "TO": 16.0
+          },
+          "fg_pct": 0.6,
+          "ft_pct": 0.8947368421052632,
+          "per_game": {
+            "FGM_per_g": 11.25,
+            "FGA_per_g": 18.75,
+            "FTM_per_g": 4.25,
+            "FTA_per_g": 4.75,
+            "3PTM_per_g": 2.0,
+            "PTS_per_g": 28.75,
+            "REB_per_g": 12.0,
+            "AST_per_g": 9.5,
+            "ST_per_g": 0.5,
+            "BLK_per_g": 0.75,
+            "TO_per_g": 4.0
+          },
+          "fantasy_teams": [
+            "Kligers"
+          ],
+          "value": 38.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 6016,
+          "name": "Trae Young",
+          "team": "WAS",
+          "position": "PG",
+          "gp": 4,
+          "totals": {
+            "FGM": 12.0,
+            "FGA": 42.0,
+            "FTM": 17.0,
+            "FTA": 19.0,
+            "3PTM": 10.0,
+            "PTS": 51.0,
+            "REB": 9.0,
+            "AST": 36.0,
+            "ST": 7.0,
+            "BLK": 0.0,
+            "TO": 9.0
+          },
+          "fg_pct": 0.2857142857142857,
+          "ft_pct": 0.8947368421052632,
+          "per_game": {
+            "FGM_per_g": 3.0,
+            "FGA_per_g": 10.5,
+            "FTM_per_g": 4.25,
+            "FTA_per_g": 4.75,
+            "3PTM_per_g": 2.5,
+            "PTS_per_g": 12.75,
+            "REB_per_g": 2.25,
+            "AST_per_g": 9.0,
+            "ST_per_g": 1.75,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 2.25
+          },
+          "fantasy_teams": [
+            "Baked Zucchini\u2019s"
+          ],
+          "value": 36.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "ST": [
+        {
+          "player_id": 6698,
+          "name": "Dyson Daniels",
+          "team": "ATL",
+          "position": "SG, SF",
+          "gp": 3,
+          "totals": {
+            "FGM": 12.0,
+            "FGA": 28.0,
+            "FTM": 1.0,
+            "FTA": 2.0,
+            "3PTM": 1.0,
+            "PTS": 26.0,
+            "REB": 32.0,
+            "AST": 22.0,
+            "ST": 11.0,
+            "BLK": 2.0,
+            "TO": 6.0
+          },
+          "fg_pct": 0.42857142857142855,
+          "ft_pct": 0.5,
+          "per_game": {
+            "FGM_per_g": 4.0,
+            "FGA_per_g": 9.333333333333334,
+            "FTM_per_g": 0.3333333333333333,
+            "FTA_per_g": 0.6666666666666666,
+            "3PTM_per_g": 0.3333333333333333,
+            "PTS_per_g": 8.666666666666666,
+            "REB_per_g": 10.666666666666666,
+            "AST_per_g": 7.333333333333333,
+            "ST_per_g": 3.6666666666666665,
+            "BLK_per_g": 0.6666666666666666,
+            "TO_per_g": 2.0
+          },
+          "fantasy_teams": [
+            "Foxy Fox"
+          ],
+          "value": 11.0,
+          "type": "total",
+          "star_count": 2
+        },
+        {
+          "player_id": 10096,
+          "name": "Ausar Thompson",
+          "team": "DET",
+          "position": "SG, SF, PF",
+          "gp": 4,
+          "totals": {
+            "FGM": 24.0,
+            "FGA": 38.0,
+            "FTM": 7.0,
+            "FTA": 8.0,
+            "3PTM": 0.0,
+            "PTS": 55.0,
+            "REB": 34.0,
+            "AST": 24.0,
+            "ST": 10.0,
+            "BLK": 2.0,
+            "TO": 8.0
+          },
+          "fg_pct": 0.631578947368421,
+          "ft_pct": 0.875,
+          "per_game": {
+            "FGM_per_g": 6.0,
+            "FGA_per_g": 9.5,
+            "FTM_per_g": 1.75,
+            "FTA_per_g": 2.0,
+            "3PTM_per_g": 0.0,
+            "PTS_per_g": 13.75,
+            "REB_per_g": 8.5,
+            "AST_per_g": 6.0,
+            "ST_per_g": 2.5,
+            "BLK_per_g": 0.5,
+            "TO_per_g": 2.0
+          },
+          "fantasy_teams": [
+            "Werder bremen"
+          ],
+          "value": 10.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 5638,
+          "name": "Jamal Murray",
+          "team": "DEN",
+          "position": "PG",
+          "gp": 4,
+          "totals": {
+            "FGM": 33.0,
+            "FGA": 66.0,
+            "FTM": 32.0,
+            "FTA": 34.0,
+            "3PTM": 10.0,
+            "PTS": 108.0,
+            "REB": 18.0,
+            "AST": 20.0,
+            "ST": 9.0,
+            "BLK": 4.0,
+            "TO": 10.0
+          },
+          "fg_pct": 0.5,
+          "ft_pct": 0.9411764705882353,
+          "per_game": {
+            "FGM_per_g": 8.25,
+            "FGA_per_g": 16.5,
+            "FTM_per_g": 8.0,
+            "FTA_per_g": 8.5,
+            "3PTM_per_g": 2.5,
+            "PTS_per_g": 27.0,
+            "REB_per_g": 4.5,
+            "AST_per_g": 5.0,
+            "ST_per_g": 2.25,
+            "BLK_per_g": 1.0,
+            "TO_per_g": 2.5
+          },
+          "fantasy_teams": [
+            "SeGA Statums"
+          ],
+          "value": 9.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "BLK": [
+        {
+          "player_id": 10285,
+          "name": "Donovan Clingan",
+          "team": "POR",
+          "position": "C",
+          "gp": 4,
+          "totals": {
+            "FGM": 22.0,
+            "FGA": 35.0,
+            "FTM": 4.0,
+            "FTA": 8.0,
+            "3PTM": 3.0,
+            "PTS": 51.0,
+            "REB": 48.0,
+            "AST": 12.0,
+            "ST": 4.0,
+            "BLK": 8.0,
+            "TO": 7.0
+          },
+          "fg_pct": 0.6285714285714286,
+          "ft_pct": 0.5,
+          "per_game": {
+            "FGM_per_g": 5.5,
+            "FGA_per_g": 8.75,
+            "FTM_per_g": 1.0,
+            "FTA_per_g": 2.0,
+            "3PTM_per_g": 0.75,
+            "PTS_per_g": 12.75,
+            "REB_per_g": 12.0,
+            "AST_per_g": 3.0,
+            "ST_per_g": 1.0,
+            "BLK_per_g": 2.0,
+            "TO_per_g": 1.75
+          },
+          "fantasy_teams": [
+            "Why Not"
+          ],
+          "value": 8.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 10460,
+          "name": "Joan Beringer",
+          "team": "MIN",
+          "position": "PF, C",
+          "gp": 4,
+          "totals": {
+            "FGM": 2.0,
+            "FGA": 5.0,
+            "FTM": 4.0,
+            "FTA": 10.0,
+            "3PTM": 0.0,
+            "PTS": 8.0,
+            "REB": 24.0,
+            "AST": 0.0,
+            "ST": 2.0,
+            "BLK": 8.0,
+            "TO": 2.0
+          },
+          "fg_pct": 0.4,
+          "ft_pct": 0.4,
+          "per_game": {
+            "FGM_per_g": 0.5,
+            "FGA_per_g": 1.25,
+            "FTM_per_g": 1.0,
+            "FTA_per_g": 2.5,
+            "3PTM_per_g": 0.0,
+            "PTS_per_g": 2.0,
+            "REB_per_g": 6.0,
+            "AST_per_g": 0.0,
+            "ST_per_g": 0.5,
+            "BLK_per_g": 2.0,
+            "TO_per_g": 0.5
+          },
+          "fantasy_teams": [
+            "Maccabi Heat Haifa"
+          ],
+          "value": 8.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 10094,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "position": "C",
+          "gp": 3,
+          "totals": {
+            "FGM": 44.0,
+            "FGA": 78.0,
+            "FTM": 11.0,
+            "FTA": 12.0,
+            "3PTM": 8.0,
+            "PTS": 107.0,
+            "REB": 47.0,
+            "AST": 8.0,
+            "ST": 6.0,
+            "BLK": 7.0,
+            "TO": 9.0
+          },
+          "fg_pct": 0.5641025641025641,
+          "ft_pct": 0.9166666666666666,
+          "per_game": {
+            "FGM_per_g": 14.666666666666666,
+            "FGA_per_g": 26.0,
+            "FTM_per_g": 3.6666666666666665,
+            "FTA_per_g": 4.0,
+            "3PTM_per_g": 2.6666666666666665,
+            "PTS_per_g": 35.666666666666664,
+            "REB_per_g": 15.666666666666666,
+            "AST_per_g": 2.6666666666666665,
+            "ST_per_g": 2.0,
+            "BLK_per_g": 2.3333333333333335,
+            "TO_per_g": 3.0
+          },
+          "fantasy_teams": [
+            "Maccabi Heat Haifa"
+          ],
+          "value": 7.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "TO": [
+        {
+          "player_id": 6014,
+          "name": "Luka Don\u010di\u0107",
+          "team": "LAL",
+          "position": "PG, SG",
+          "gp": 3,
+          "totals": {
+            "FGM": 32.0,
+            "FGA": 80.0,
+            "FTM": 17.0,
+            "FTA": 20.0,
+            "3PTM": 9.0,
+            "PTS": 90.0,
+            "REB": 16.0,
+            "AST": 22.0,
+            "ST": 5.0,
+            "BLK": 1.0,
+            "TO": 20.0
+          },
+          "fg_pct": 0.4,
+          "ft_pct": 0.85,
+          "per_game": {
+            "FGM_per_g": 10.666666666666666,
+            "FGA_per_g": 26.666666666666668,
+            "FTM_per_g": 5.666666666666667,
+            "FTA_per_g": 6.666666666666667,
+            "3PTM_per_g": 3.0,
+            "PTS_per_g": 30.0,
+            "REB_per_g": 5.333333333333333,
+            "AST_per_g": 7.333333333333333,
+            "ST_per_g": 1.6666666666666667,
+            "BLK_per_g": 0.3333333333333333,
+            "TO_per_g": 6.666666666666667
+          },
+          "fantasy_teams": [
+            "Baked Zucchini\u2019s"
+          ],
+          "value": 20.0,
+          "type": "total",
+          "star_count": 2
+        },
+        {
+          "player_id": 6548,
+          "name": "Josh Giddey",
+          "team": "CHI",
+          "position": "PG, SG",
+          "gp": 4,
+          "totals": {
+            "FGM": 20.0,
+            "FGA": 40.0,
+            "FTM": 3.0,
+            "FTA": 5.0,
+            "3PTM": 4.0,
+            "PTS": 47.0,
+            "REB": 38.0,
+            "AST": 46.0,
+            "ST": 1.0,
+            "BLK": 2.0,
+            "TO": 17.0
+          },
+          "fg_pct": 0.5,
+          "ft_pct": 0.6,
+          "per_game": {
+            "FGM_per_g": 5.0,
+            "FGA_per_g": 10.0,
+            "FTM_per_g": 0.75,
+            "FTA_per_g": 1.25,
+            "3PTM_per_g": 1.0,
+            "PTS_per_g": 11.75,
+            "REB_per_g": 9.5,
+            "AST_per_g": 11.5,
+            "ST_per_g": 0.25,
+            "BLK_per_g": 0.5,
+            "TO_per_g": 4.25
+          },
+          "fantasy_teams": [
+            "Foxy Fox"
+          ],
+          "value": 17.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 5352,
+          "name": "Nikola Joki\u0107",
+          "team": "DEN",
+          "position": "C",
+          "gp": 4,
+          "totals": {
+            "FGM": 45.0,
+            "FGA": 75.0,
+            "FTM": 17.0,
+            "FTA": 19.0,
+            "3PTM": 8.0,
+            "PTS": 115.0,
+            "REB": 48.0,
+            "AST": 38.0,
+            "ST": 2.0,
+            "BLK": 3.0,
+            "TO": 16.0
+          },
+          "fg_pct": 0.6,
+          "ft_pct": 0.8947368421052632,
+          "per_game": {
+            "FGM_per_g": 11.25,
+            "FGA_per_g": 18.75,
+            "FTM_per_g": 4.25,
+            "FTA_per_g": 4.75,
+            "3PTM_per_g": 2.0,
+            "PTS_per_g": 28.75,
+            "REB_per_g": 12.0,
+            "AST_per_g": 9.5,
+            "ST_per_g": 0.5,
+            "BLK_per_g": 0.75,
+            "TO_per_g": 4.0
+          },
+          "fantasy_teams": [
+            "Kligers"
+          ],
+          "value": 16.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "yahoo_rater_top5": [
+        {
+          "player_id": 10094,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "rating": 17.606382724467444
+        },
+        {
+          "player_id": 5638,
+          "name": "Jamal Murray",
+          "team": "DEN",
+          "rating": 17.181087798993687
+        },
+        {
+          "player_id": 5352,
+          "name": "Nikola Joki\u0107",
+          "team": "DEN",
+          "rating": 16.23968443174762
+        },
+        {
+          "player_id": 6550,
+          "name": "Franz Wagner",
+          "team": "ORL",
+          "rating": 14.80066416696325
+        },
+        {
+          "player_id": 5294,
+          "name": "Joel Embiid",
+          "team": "PHI",
+          "rating": 14.04316035914088
         }
       ]
     }
