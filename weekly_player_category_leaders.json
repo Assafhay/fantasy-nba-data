@@ -3,14 +3,15 @@
     "league_id": "14625",
     "league_name": "Domination League",
     "season": "2026",
-    "generated_at": "2026-11-23T10:18:58.026732Z",
+    "generated_at": "2026-11-30T08:25:34.960642Z",
     "source": "Yahoo pages (league sync bookmarklet) + season-total snapshots",
     "player_source": {
       "1": "snapshots (all players)",
       "2": "snapshots (all players)",
       "3": "snapshots (all players)",
       "4": "snapshots (all players)",
-      "5": "snapshots (all players)"
+      "5": "snapshots (all players)",
+      "6": "snapshots (all players)"
     }
   },
   "weeks": {
@@ -5804,6 +5805,1165 @@
           "name": "Joel Embiid",
           "team": "PHI",
           "rating": 14.04316035914088
+        }
+      ]
+    },
+    "6": {
+      "FG%": [
+        {
+          "player_id": 10108,
+          "name": "Amen Thompson",
+          "team": "HOU",
+          "position": "PG, SG",
+          "gp": 3,
+          "totals": {
+            "FGM": 24.0,
+            "FGA": 37.0,
+            "FTM": 9.0,
+            "FTA": 16.0,
+            "3PTM": 1.0,
+            "PTS": 58.0,
+            "REB": 19.0,
+            "AST": 14.0,
+            "ST": 1.0,
+            "BLK": 3.0,
+            "TO": 2.0
+          },
+          "fg_pct": 0.6486486486486487,
+          "ft_pct": 0.5625,
+          "per_game": {
+            "FGM_per_g": 8.0,
+            "FGA_per_g": 12.333333333333334,
+            "FTM_per_g": 3.0,
+            "FTA_per_g": 5.333333333333333,
+            "3PTM_per_g": 0.3333333333333333,
+            "PTS_per_g": 19.333333333333332,
+            "REB_per_g": 6.333333333333333,
+            "AST_per_g": 4.666666666666667,
+            "ST_per_g": 0.3333333333333333,
+            "BLK_per_g": 1.0,
+            "TO_per_g": 0.6666666666666666
+          },
+          "fantasy_teams": [
+            "Sektzia Shefel"
+          ],
+          "value": 0.6486486486486487,
+          "type": "percentage",
+          "star_count": 1
+        },
+        {
+          "player_id": 6163,
+          "name": "Zion Williamson",
+          "team": "NOP",
+          "position": "PF, C",
+          "gp": 2,
+          "totals": {
+            "FGM": 21.0,
+            "FGA": 33.0,
+            "FTM": 8.0,
+            "FTA": 10.0,
+            "3PTM": 0.0,
+            "PTS": 50.0,
+            "REB": 11.0,
+            "AST": 5.0,
+            "ST": 2.0,
+            "BLK": 1.0,
+            "TO": 9.0
+          },
+          "fg_pct": 0.6363636363636364,
+          "ft_pct": 0.8,
+          "per_game": {
+            "FGM_per_g": 10.5,
+            "FGA_per_g": 16.5,
+            "FTM_per_g": 4.0,
+            "FTA_per_g": 5.0,
+            "3PTM_per_g": 0.0,
+            "PTS_per_g": 25.0,
+            "REB_per_g": 5.5,
+            "AST_per_g": 2.5,
+            "ST_per_g": 1.0,
+            "BLK_per_g": 0.5,
+            "TO_per_g": 4.5
+          },
+          "fantasy_teams": [
+            "James of Thrones"
+          ],
+          "value": 0.6363636363636364,
+          "type": "percentage",
+          "star_count": 0
+        },
+        {
+          "player_id": 3704,
+          "name": "LeBron James",
+          "team": "PHI",
+          "position": "SF, PF",
+          "gp": 3,
+          "totals": {
+            "FGM": 25.0,
+            "FGA": 41.0,
+            "FTM": 8.0,
+            "FTA": 10.0,
+            "3PTM": 11.0,
+            "PTS": 69.0,
+            "REB": 23.0,
+            "AST": 21.0,
+            "ST": 1.0,
+            "BLK": 1.0,
+            "TO": 6.0
+          },
+          "fg_pct": 0.6097560975609756,
+          "ft_pct": 0.8,
+          "per_game": {
+            "FGM_per_g": 8.333333333333334,
+            "FGA_per_g": 13.666666666666666,
+            "FTM_per_g": 2.6666666666666665,
+            "FTA_per_g": 3.3333333333333335,
+            "3PTM_per_g": 3.6666666666666665,
+            "PTS_per_g": 23.0,
+            "REB_per_g": 7.666666666666667,
+            "AST_per_g": 7.0,
+            "ST_per_g": 0.3333333333333333,
+            "BLK_per_g": 0.3333333333333333,
+            "TO_per_g": 2.0
+          },
+          "fantasy_teams": [
+            "Kligers"
+          ],
+          "value": 0.6097560975609756,
+          "type": "percentage",
+          "star_count": 0
+        }
+      ],
+      "FT%": [
+        {
+          "player_id": 6559,
+          "name": "Trey Murphy III",
+          "team": "NOP",
+          "position": "SG, SF",
+          "gp": 3,
+          "totals": {
+            "FGM": 22.0,
+            "FGA": 46.0,
+            "FTM": 12.0,
+            "FTA": 12.0,
+            "3PTM": 8.0,
+            "PTS": 64.0,
+            "REB": 16.0,
+            "AST": 5.0,
+            "ST": 9.0,
+            "BLK": 0.0,
+            "TO": 2.0
+          },
+          "fg_pct": 0.4782608695652174,
+          "ft_pct": 1.0,
+          "per_game": {
+            "FGM_per_g": 7.333333333333333,
+            "FGA_per_g": 15.333333333333334,
+            "FTM_per_g": 4.0,
+            "FTA_per_g": 4.0,
+            "3PTM_per_g": 2.6666666666666665,
+            "PTS_per_g": 21.333333333333332,
+            "REB_per_g": 5.333333333333333,
+            "AST_per_g": 1.6666666666666667,
+            "ST_per_g": 3.0,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 0.6666666666666666
+          },
+          "fantasy_teams": [
+            "SeGA Statums"
+          ],
+          "value": 1.0,
+          "type": "percentage",
+          "star_count": 1
+        },
+        {
+          "player_id": 6175,
+          "name": "Tyler Herro",
+          "team": "MIL",
+          "position": "PG, SG",
+          "gp": 3,
+          "totals": {
+            "FGM": 27.0,
+            "FGA": 51.0,
+            "FTM": 17.0,
+            "FTA": 17.0,
+            "3PTM": 9.0,
+            "PTS": 80.0,
+            "REB": 11.0,
+            "AST": 17.0,
+            "ST": 4.0,
+            "BLK": 1.0,
+            "TO": 11.0
+          },
+          "fg_pct": 0.5294117647058824,
+          "ft_pct": 1.0,
+          "per_game": {
+            "FGM_per_g": 9.0,
+            "FGA_per_g": 17.0,
+            "FTM_per_g": 5.666666666666667,
+            "FTA_per_g": 5.666666666666667,
+            "3PTM_per_g": 3.0,
+            "PTS_per_g": 26.666666666666668,
+            "REB_per_g": 3.6666666666666665,
+            "AST_per_g": 5.666666666666667,
+            "ST_per_g": 1.3333333333333333,
+            "BLK_per_g": 0.3333333333333333,
+            "TO_per_g": 3.6666666666666665
+          },
+          "fantasy_teams": [
+            "Werder bremen"
+          ],
+          "value": 1.0,
+          "type": "percentage",
+          "star_count": 1
+        },
+        {
+          "player_id": 6205,
+          "name": "N. Alexander-Walker",
+          "team": "ATL",
+          "position": "PG, SG",
+          "gp": 2,
+          "totals": {
+            "FGM": 12.0,
+            "FGA": 33.0,
+            "FTM": 10.0,
+            "FTA": 10.0,
+            "3PTM": 5.0,
+            "PTS": 39.0,
+            "REB": 6.0,
+            "AST": 5.0,
+            "ST": 2.0,
+            "BLK": 0.0,
+            "TO": 3.0
+          },
+          "fg_pct": 0.36363636363636365,
+          "ft_pct": 1.0,
+          "per_game": {
+            "FGM_per_g": 6.0,
+            "FGA_per_g": 16.5,
+            "FTM_per_g": 5.0,
+            "FTA_per_g": 5.0,
+            "3PTM_per_g": 2.5,
+            "PTS_per_g": 19.5,
+            "REB_per_g": 3.0,
+            "AST_per_g": 2.5,
+            "ST_per_g": 1.0,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 1.5
+          },
+          "fantasy_teams": [
+            "Dirk Dirk"
+          ],
+          "value": 1.0,
+          "type": "percentage",
+          "star_count": 1
+        }
+      ],
+      "3PTM": [
+        {
+          "player_id": 6580,
+          "name": "Ayo Dosunmu",
+          "team": "MIN",
+          "position": "PG, SG",
+          "gp": 4,
+          "totals": {
+            "FGM": 38.0,
+            "FGA": 64.0,
+            "FTM": 8.0,
+            "FTA": 9.0,
+            "3PTM": 16.0,
+            "PTS": 100.0,
+            "REB": 16.0,
+            "AST": 23.0,
+            "ST": 6.0,
+            "BLK": 1.0,
+            "TO": 9.0
+          },
+          "fg_pct": 0.59375,
+          "ft_pct": 0.8888888888888888,
+          "per_game": {
+            "FGM_per_g": 9.5,
+            "FGA_per_g": 16.0,
+            "FTM_per_g": 2.0,
+            "FTA_per_g": 2.25,
+            "3PTM_per_g": 4.0,
+            "PTS_per_g": 25.0,
+            "REB_per_g": 4.0,
+            "AST_per_g": 5.75,
+            "ST_per_g": 1.5,
+            "BLK_per_g": 0.25,
+            "TO_per_g": 2.25
+          },
+          "fantasy_teams": [
+            "Why Not"
+          ],
+          "value": 16.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 10100,
+          "name": "Keyonte George",
+          "team": "UTA",
+          "position": "PG, SG",
+          "gp": 3,
+          "totals": {
+            "FGM": 25.0,
+            "FGA": 45.0,
+            "FTM": 7.0,
+            "FTA": 11.0,
+            "3PTM": 14.0,
+            "PTS": 71.0,
+            "REB": 11.0,
+            "AST": 11.0,
+            "ST": 5.0,
+            "BLK": 1.0,
+            "TO": 12.0
+          },
+          "fg_pct": 0.5555555555555556,
+          "ft_pct": 0.6363636363636364,
+          "per_game": {
+            "FGM_per_g": 8.333333333333334,
+            "FGA_per_g": 15.0,
+            "FTM_per_g": 2.3333333333333335,
+            "FTA_per_g": 3.6666666666666665,
+            "3PTM_per_g": 4.666666666666667,
+            "PTS_per_g": 23.666666666666668,
+            "REB_per_g": 3.6666666666666665,
+            "AST_per_g": 3.6666666666666665,
+            "ST_per_g": 1.6666666666666667,
+            "BLK_per_g": 0.3333333333333333,
+            "TO_per_g": 4.0
+          },
+          "fantasy_teams": [
+            "The Glove"
+          ],
+          "value": 14.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 6057,
+          "name": "De'Anthony Melton",
+          "team": "GSW",
+          "position": "PG, SG",
+          "gp": 3,
+          "totals": {
+            "FGM": 15.0,
+            "FGA": 37.0,
+            "FTM": 0.0,
+            "FTA": 0.0,
+            "3PTM": 14.0,
+            "PTS": 44.0,
+            "REB": 17.0,
+            "AST": 19.0,
+            "ST": 5.0,
+            "BLK": 2.0,
+            "TO": 9.0
+          },
+          "fg_pct": 0.40540540540540543,
+          "ft_pct": null,
+          "per_game": {
+            "FGM_per_g": 5.0,
+            "FGA_per_g": 12.333333333333334,
+            "FTM_per_g": 0.0,
+            "FTA_per_g": 0.0,
+            "3PTM_per_g": 4.666666666666667,
+            "PTS_per_g": 14.666666666666666,
+            "REB_per_g": 5.666666666666667,
+            "AST_per_g": 6.333333333333333,
+            "ST_per_g": 1.6666666666666667,
+            "BLK_per_g": 0.6666666666666666,
+            "TO_per_g": 3.0
+          },
+          "fantasy_teams": [
+            "Uncle Drew"
+          ],
+          "value": 14.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "PTS": [
+        {
+          "player_id": 10094,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "position": "C",
+          "gp": 3,
+          "totals": {
+            "FGM": 40.0,
+            "FGA": 78.0,
+            "FTM": 23.0,
+            "FTA": 33.0,
+            "3PTM": 6.0,
+            "PTS": 109.0,
+            "REB": 42.0,
+            "AST": 8.0,
+            "ST": 7.0,
+            "BLK": 11.0,
+            "TO": 6.0
+          },
+          "fg_pct": 0.5128205128205128,
+          "ft_pct": 0.696969696969697,
+          "per_game": {
+            "FGM_per_g": 13.333333333333334,
+            "FGA_per_g": 26.0,
+            "FTM_per_g": 7.666666666666667,
+            "FTA_per_g": 11.0,
+            "3PTM_per_g": 2.0,
+            "PTS_per_g": 36.333333333333336,
+            "REB_per_g": 14.0,
+            "AST_per_g": 2.6666666666666665,
+            "ST_per_g": 2.3333333333333335,
+            "BLK_per_g": 3.6666666666666665,
+            "TO_per_g": 2.0
+          },
+          "fantasy_teams": [
+            "Maccabi Heat Haifa"
+          ],
+          "value": 109.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 6515,
+          "name": "Scottie Barnes",
+          "team": "TOR",
+          "position": "SF, PF, C",
+          "gp": 3,
+          "totals": {
+            "FGM": 39.0,
+            "FGA": 74.0,
+            "FTM": 22.0,
+            "FTA": 24.0,
+            "3PTM": 6.0,
+            "PTS": 106.0,
+            "REB": 16.0,
+            "AST": 17.0,
+            "ST": 2.0,
+            "BLK": 8.0,
+            "TO": 5.0
+          },
+          "fg_pct": 0.527027027027027,
+          "ft_pct": 0.9166666666666666,
+          "per_game": {
+            "FGM_per_g": 13.0,
+            "FGA_per_g": 24.666666666666668,
+            "FTM_per_g": 7.333333333333333,
+            "FTA_per_g": 8.0,
+            "3PTM_per_g": 2.0,
+            "PTS_per_g": 35.333333333333336,
+            "REB_per_g": 5.333333333333333,
+            "AST_per_g": 5.666666666666667,
+            "ST_per_g": 0.6666666666666666,
+            "BLK_per_g": 2.6666666666666665,
+            "TO_per_g": 1.6666666666666667
+          },
+          "fantasy_teams": [
+            "The Glove"
+          ],
+          "value": 106.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 5318,
+          "name": "Julius Randle",
+          "team": "BKN",
+          "position": "PF",
+          "gp": 4,
+          "totals": {
+            "FGM": 39.0,
+            "FGA": 67.0,
+            "FTM": 21.0,
+            "FTA": 24.0,
+            "3PTM": 7.0,
+            "PTS": 106.0,
+            "REB": 24.0,
+            "AST": 15.0,
+            "ST": 1.0,
+            "BLK": 0.0,
+            "TO": 16.0
+          },
+          "fg_pct": 0.582089552238806,
+          "ft_pct": 0.875,
+          "per_game": {
+            "FGM_per_g": 9.75,
+            "FGA_per_g": 16.75,
+            "FTM_per_g": 5.25,
+            "FTA_per_g": 6.0,
+            "3PTM_per_g": 1.75,
+            "PTS_per_g": 26.5,
+            "REB_per_g": 6.0,
+            "AST_per_g": 3.75,
+            "ST_per_g": 0.25,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 4.0
+          },
+          "fantasy_teams": [
+            "Uncle Drew"
+          ],
+          "value": 106.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "REB": [
+        {
+          "player_id": 10285,
+          "name": "Donovan Clingan",
+          "team": "POR",
+          "position": "C",
+          "gp": 4,
+          "totals": {
+            "FGM": 15.0,
+            "FGA": 30.0,
+            "FTM": 7.0,
+            "FTA": 13.0,
+            "3PTM": 4.0,
+            "PTS": 41.0,
+            "REB": 51.0,
+            "AST": 11.0,
+            "ST": 1.0,
+            "BLK": 11.0,
+            "TO": 5.0
+          },
+          "fg_pct": 0.5,
+          "ft_pct": 0.5384615384615384,
+          "per_game": {
+            "FGM_per_g": 3.75,
+            "FGA_per_g": 7.5,
+            "FTM_per_g": 1.75,
+            "FTA_per_g": 3.25,
+            "3PTM_per_g": 1.0,
+            "PTS_per_g": 10.25,
+            "REB_per_g": 12.75,
+            "AST_per_g": 2.75,
+            "ST_per_g": 0.25,
+            "BLK_per_g": 2.75,
+            "TO_per_g": 1.25
+          },
+          "fantasy_teams": [
+            "Why Not"
+          ],
+          "value": 51.0,
+          "type": "total",
+          "star_count": 2
+        },
+        {
+          "player_id": 5663,
+          "name": "Ivica Zubac",
+          "team": "IND",
+          "position": "C",
+          "gp": 3,
+          "totals": {
+            "FGM": 13.0,
+            "FGA": 30.0,
+            "FTM": 7.0,
+            "FTA": 10.0,
+            "3PTM": 0.0,
+            "PTS": 33.0,
+            "REB": 47.0,
+            "AST": 7.0,
+            "ST": 0.0,
+            "BLK": 0.0,
+            "TO": 6.0
+          },
+          "fg_pct": 0.43333333333333335,
+          "ft_pct": 0.7,
+          "per_game": {
+            "FGM_per_g": 4.333333333333333,
+            "FGA_per_g": 10.0,
+            "FTM_per_g": 2.3333333333333335,
+            "FTA_per_g": 3.3333333333333335,
+            "3PTM_per_g": 0.0,
+            "PTS_per_g": 11.0,
+            "REB_per_g": 15.666666666666666,
+            "AST_per_g": 2.3333333333333335,
+            "ST_per_g": 0.0,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 2.0
+          },
+          "fantasy_teams": [
+            "Dirk Dirk"
+          ],
+          "value": 47.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 5185,
+          "name": "Giannis Antetokounmpo",
+          "team": "MIA",
+          "position": "PF, C",
+          "gp": 3,
+          "totals": {
+            "FGM": 34.0,
+            "FGA": 60.0,
+            "FTM": 22.0,
+            "FTA": 30.0,
+            "3PTM": 0.0,
+            "PTS": 90.0,
+            "REB": 46.0,
+            "AST": 11.0,
+            "ST": 4.0,
+            "BLK": 2.0,
+            "TO": 11.0
+          },
+          "fg_pct": 0.5666666666666667,
+          "ft_pct": 0.7333333333333333,
+          "per_game": {
+            "FGM_per_g": 11.333333333333334,
+            "FGA_per_g": 20.0,
+            "FTM_per_g": 7.333333333333333,
+            "FTA_per_g": 10.0,
+            "3PTM_per_g": 0.0,
+            "PTS_per_g": 30.0,
+            "REB_per_g": 15.333333333333334,
+            "AST_per_g": 3.6666666666666665,
+            "ST_per_g": 1.3333333333333333,
+            "BLK_per_g": 0.6666666666666666,
+            "TO_per_g": 3.6666666666666665
+          },
+          "fantasy_teams": [
+            "Werder bremen"
+          ],
+          "value": 46.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "AST": [
+        {
+          "player_id": 10290,
+          "name": "Stephon Castle",
+          "team": "SAS",
+          "position": "PG, SG",
+          "gp": 4,
+          "totals": {
+            "FGM": 31.0,
+            "FGA": 67.0,
+            "FTM": 16.0,
+            "FTA": 17.0,
+            "3PTM": 13.0,
+            "PTS": 91.0,
+            "REB": 22.0,
+            "AST": 38.0,
+            "ST": 2.0,
+            "BLK": 2.0,
+            "TO": 11.0
+          },
+          "fg_pct": 0.4626865671641791,
+          "ft_pct": 0.9411764705882353,
+          "per_game": {
+            "FGM_per_g": 7.75,
+            "FGA_per_g": 16.75,
+            "FTM_per_g": 4.0,
+            "FTA_per_g": 4.25,
+            "3PTM_per_g": 3.25,
+            "PTS_per_g": 22.75,
+            "REB_per_g": 5.5,
+            "AST_per_g": 9.5,
+            "ST_per_g": 0.5,
+            "BLK_per_g": 0.5,
+            "TO_per_g": 2.75
+          },
+          "fantasy_teams": [
+            "Foxy Fox"
+          ],
+          "value": 38.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 6417,
+          "name": "Immanuel Quickley",
+          "team": "TOR",
+          "position": "PG, SG",
+          "gp": 3,
+          "totals": {
+            "FGM": 20.0,
+            "FGA": 45.0,
+            "FTM": 6.0,
+            "FTA": 7.0,
+            "3PTM": 9.0,
+            "PTS": 55.0,
+            "REB": 14.0,
+            "AST": 34.0,
+            "ST": 1.0,
+            "BLK": 0.0,
+            "TO": 6.0
+          },
+          "fg_pct": 0.4444444444444444,
+          "ft_pct": 0.8571428571428571,
+          "per_game": {
+            "FGM_per_g": 6.666666666666667,
+            "FGA_per_g": 15.0,
+            "FTM_per_g": 2.0,
+            "FTA_per_g": 2.3333333333333335,
+            "3PTM_per_g": 3.0,
+            "PTS_per_g": 18.333333333333332,
+            "REB_per_g": 4.666666666666667,
+            "AST_per_g": 11.333333333333334,
+            "ST_per_g": 0.3333333333333333,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 2.0
+          },
+          "fantasy_teams": [
+            "Uncle Drew"
+          ],
+          "value": 34.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 6167,
+          "name": "Darius Garland",
+          "team": "LAC",
+          "position": "PG",
+          "gp": 4,
+          "totals": {
+            "FGM": 26.0,
+            "FGA": 58.0,
+            "FTM": 5.0,
+            "FTA": 6.0,
+            "3PTM": 10.0,
+            "PTS": 67.0,
+            "REB": 8.0,
+            "AST": 29.0,
+            "ST": 2.0,
+            "BLK": 0.0,
+            "TO": 12.0
+          },
+          "fg_pct": 0.4482758620689655,
+          "ft_pct": 0.8333333333333334,
+          "per_game": {
+            "FGM_per_g": 6.5,
+            "FGA_per_g": 14.5,
+            "FTM_per_g": 1.25,
+            "FTA_per_g": 1.5,
+            "3PTM_per_g": 2.5,
+            "PTS_per_g": 16.75,
+            "REB_per_g": 2.0,
+            "AST_per_g": 7.25,
+            "ST_per_g": 0.5,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 3.0
+          },
+          "fantasy_teams": [
+            "Baked Zucchini\u2019s"
+          ],
+          "value": 29.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "ST": [
+        {
+          "player_id": 10440,
+          "name": "Jeremiah Fears",
+          "team": "NOP",
+          "position": "PG, SG",
+          "gp": 3,
+          "totals": {
+            "FGM": 10.0,
+            "FGA": 45.0,
+            "FTM": 8.0,
+            "FTA": 11.0,
+            "3PTM": 1.0,
+            "PTS": 29.0,
+            "REB": 10.0,
+            "AST": 20.0,
+            "ST": 13.0,
+            "BLK": 1.0,
+            "TO": 9.0
+          },
+          "fg_pct": 0.2222222222222222,
+          "ft_pct": 0.7272727272727273,
+          "per_game": {
+            "FGM_per_g": 3.3333333333333335,
+            "FGA_per_g": 15.0,
+            "FTM_per_g": 2.6666666666666665,
+            "FTA_per_g": 3.6666666666666665,
+            "3PTM_per_g": 0.3333333333333333,
+            "PTS_per_g": 9.666666666666666,
+            "REB_per_g": 3.3333333333333335,
+            "AST_per_g": 6.666666666666667,
+            "ST_per_g": 4.333333333333333,
+            "BLK_per_g": 0.3333333333333333,
+            "TO_per_g": 3.0
+          },
+          "fantasy_teams": [
+            "Maccabi Heat Haifa"
+          ],
+          "value": 13.0,
+          "type": "total",
+          "star_count": 1
+        },
+        {
+          "player_id": 5826,
+          "name": "Donovan Mitchell",
+          "team": "CLE",
+          "position": "PG, SG",
+          "gp": 3,
+          "totals": {
+            "FGM": 29.0,
+            "FGA": 62.0,
+            "FTM": 23.0,
+            "FTA": 29.0,
+            "3PTM": 4.0,
+            "PTS": 85.0,
+            "REB": 11.0,
+            "AST": 18.0,
+            "ST": 10.0,
+            "BLK": 4.0,
+            "TO": 10.0
+          },
+          "fg_pct": 0.46774193548387094,
+          "ft_pct": 0.7931034482758621,
+          "per_game": {
+            "FGM_per_g": 9.666666666666666,
+            "FGA_per_g": 20.666666666666668,
+            "FTM_per_g": 7.666666666666667,
+            "FTA_per_g": 9.666666666666666,
+            "3PTM_per_g": 1.3333333333333333,
+            "PTS_per_g": 28.333333333333332,
+            "REB_per_g": 3.6666666666666665,
+            "AST_per_g": 6.0,
+            "ST_per_g": 3.3333333333333335,
+            "BLK_per_g": 1.3333333333333333,
+            "TO_per_g": 3.3333333333333335
+          },
+          "fantasy_teams": [
+            "Clowney Nico"
+          ],
+          "value": 10.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 6559,
+          "name": "Trey Murphy III",
+          "team": "NOP",
+          "position": "SG, SF",
+          "gp": 3,
+          "totals": {
+            "FGM": 22.0,
+            "FGA": 46.0,
+            "FTM": 12.0,
+            "FTA": 12.0,
+            "3PTM": 8.0,
+            "PTS": 64.0,
+            "REB": 16.0,
+            "AST": 5.0,
+            "ST": 9.0,
+            "BLK": 0.0,
+            "TO": 2.0
+          },
+          "fg_pct": 0.4782608695652174,
+          "ft_pct": 1.0,
+          "per_game": {
+            "FGM_per_g": 7.333333333333333,
+            "FGA_per_g": 15.333333333333334,
+            "FTM_per_g": 4.0,
+            "FTA_per_g": 4.0,
+            "3PTM_per_g": 2.6666666666666665,
+            "PTS_per_g": 21.333333333333332,
+            "REB_per_g": 5.333333333333333,
+            "AST_per_g": 1.6666666666666667,
+            "ST_per_g": 3.0,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 0.6666666666666666
+          },
+          "fantasy_teams": [
+            "SeGA Statums"
+          ],
+          "value": 9.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "BLK": [
+        {
+          "player_id": 10094,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "position": "C",
+          "gp": 3,
+          "totals": {
+            "FGM": 40.0,
+            "FGA": 78.0,
+            "FTM": 23.0,
+            "FTA": 33.0,
+            "3PTM": 6.0,
+            "PTS": 109.0,
+            "REB": 42.0,
+            "AST": 8.0,
+            "ST": 7.0,
+            "BLK": 11.0,
+            "TO": 6.0
+          },
+          "fg_pct": 0.5128205128205128,
+          "ft_pct": 0.696969696969697,
+          "per_game": {
+            "FGM_per_g": 13.333333333333334,
+            "FGA_per_g": 26.0,
+            "FTM_per_g": 7.666666666666667,
+            "FTA_per_g": 11.0,
+            "3PTM_per_g": 2.0,
+            "PTS_per_g": 36.333333333333336,
+            "REB_per_g": 14.0,
+            "AST_per_g": 2.6666666666666665,
+            "ST_per_g": 2.3333333333333335,
+            "BLK_per_g": 3.6666666666666665,
+            "TO_per_g": 2.0
+          },
+          "fantasy_teams": [
+            "Maccabi Heat Haifa"
+          ],
+          "value": 11.0,
+          "type": "total",
+          "star_count": 5
+        },
+        {
+          "player_id": 10285,
+          "name": "Donovan Clingan",
+          "team": "POR",
+          "position": "C",
+          "gp": 4,
+          "totals": {
+            "FGM": 15.0,
+            "FGA": 30.0,
+            "FTM": 7.0,
+            "FTA": 13.0,
+            "3PTM": 4.0,
+            "PTS": 41.0,
+            "REB": 51.0,
+            "AST": 11.0,
+            "ST": 1.0,
+            "BLK": 11.0,
+            "TO": 5.0
+          },
+          "fg_pct": 0.5,
+          "ft_pct": 0.5384615384615384,
+          "per_game": {
+            "FGM_per_g": 3.75,
+            "FGA_per_g": 7.5,
+            "FTM_per_g": 1.75,
+            "FTA_per_g": 3.25,
+            "3PTM_per_g": 1.0,
+            "PTS_per_g": 10.25,
+            "REB_per_g": 12.75,
+            "AST_per_g": 2.75,
+            "ST_per_g": 0.25,
+            "BLK_per_g": 2.75,
+            "TO_per_g": 1.25
+          },
+          "fantasy_teams": [
+            "Why Not"
+          ],
+          "value": 11.0,
+          "type": "total",
+          "star_count": 2
+        },
+        {
+          "player_id": 10460,
+          "name": "Joan Beringer",
+          "team": "MIN",
+          "position": "PF, C",
+          "gp": 4,
+          "totals": {
+            "FGM": 2.0,
+            "FGA": 4.0,
+            "FTM": 6.0,
+            "FTA": 9.0,
+            "3PTM": 0.0,
+            "PTS": 10.0,
+            "REB": 19.0,
+            "AST": 3.0,
+            "ST": 5.0,
+            "BLK": 10.0,
+            "TO": 3.0
+          },
+          "fg_pct": 0.5,
+          "ft_pct": 0.6666666666666666,
+          "per_game": {
+            "FGM_per_g": 0.5,
+            "FGA_per_g": 1.0,
+            "FTM_per_g": 1.5,
+            "FTA_per_g": 2.25,
+            "3PTM_per_g": 0.0,
+            "PTS_per_g": 2.5,
+            "REB_per_g": 4.75,
+            "AST_per_g": 0.75,
+            "ST_per_g": 1.25,
+            "BLK_per_g": 2.5,
+            "TO_per_g": 0.75
+          },
+          "fantasy_teams": [
+            "Clowney Nico"
+          ],
+          "value": 10.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "TO": [
+        {
+          "player_id": 5318,
+          "name": "Julius Randle",
+          "team": "BKN",
+          "position": "PF",
+          "gp": 4,
+          "totals": {
+            "FGM": 39.0,
+            "FGA": 67.0,
+            "FTM": 21.0,
+            "FTA": 24.0,
+            "3PTM": 7.0,
+            "PTS": 106.0,
+            "REB": 24.0,
+            "AST": 15.0,
+            "ST": 1.0,
+            "BLK": 0.0,
+            "TO": 16.0
+          },
+          "fg_pct": 0.582089552238806,
+          "ft_pct": 0.875,
+          "per_game": {
+            "FGM_per_g": 9.75,
+            "FGA_per_g": 16.75,
+            "FTM_per_g": 5.25,
+            "FTA_per_g": 6.0,
+            "3PTM_per_g": 1.75,
+            "PTS_per_g": 26.5,
+            "REB_per_g": 6.0,
+            "AST_per_g": 3.75,
+            "ST_per_g": 0.25,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 4.0
+          },
+          "fantasy_teams": [
+            "Uncle Drew"
+          ],
+          "value": 16.0,
+          "type": "total",
+          "star_count": 2
+        },
+        {
+          "player_id": 6413,
+          "name": "Tyrese Maxey",
+          "team": "PHI",
+          "position": "PG",
+          "gp": 4,
+          "totals": {
+            "FGM": 28.0,
+            "FGA": 65.0,
+            "FTM": 20.0,
+            "FTA": 21.0,
+            "3PTM": 7.0,
+            "PTS": 83.0,
+            "REB": 9.0,
+            "AST": 24.0,
+            "ST": 1.0,
+            "BLK": 0.0,
+            "TO": 14.0
+          },
+          "fg_pct": 0.4307692307692308,
+          "ft_pct": 0.9523809523809523,
+          "per_game": {
+            "FGM_per_g": 7.0,
+            "FGA_per_g": 16.25,
+            "FTM_per_g": 5.0,
+            "FTA_per_g": 5.25,
+            "3PTM_per_g": 1.75,
+            "PTS_per_g": 20.75,
+            "REB_per_g": 2.25,
+            "AST_per_g": 6.0,
+            "ST_per_g": 0.25,
+            "BLK_per_g": 0.0,
+            "TO_per_g": 3.5
+          },
+          "fantasy_teams": [
+            "James of Thrones"
+          ],
+          "value": 14.0,
+          "type": "total",
+          "star_count": 0
+        },
+        {
+          "player_id": 5473,
+          "name": "Devin Booker",
+          "team": "PHX",
+          "position": "PG, SG",
+          "gp": 4,
+          "totals": {
+            "FGM": 34.0,
+            "FGA": 78.0,
+            "FTM": 22.0,
+            "FTA": 24.0,
+            "3PTM": 11.0,
+            "PTS": 101.0,
+            "REB": 14.0,
+            "AST": 20.0,
+            "ST": 6.0,
+            "BLK": 1.0,
+            "TO": 13.0
+          },
+          "fg_pct": 0.4358974358974359,
+          "ft_pct": 0.9166666666666666,
+          "per_game": {
+            "FGM_per_g": 8.5,
+            "FGA_per_g": 19.5,
+            "FTM_per_g": 5.5,
+            "FTA_per_g": 6.0,
+            "3PTM_per_g": 2.75,
+            "PTS_per_g": 25.25,
+            "REB_per_g": 3.5,
+            "AST_per_g": 5.0,
+            "ST_per_g": 1.5,
+            "BLK_per_g": 0.25,
+            "TO_per_g": 3.25
+          },
+          "fantasy_teams": [
+            "Sektzia Shefel"
+          ],
+          "value": 13.0,
+          "type": "total",
+          "star_count": 0
+        }
+      ],
+      "yahoo_rater_top5": [
+        {
+          "player_id": 10094,
+          "name": "Victor Wembanyama",
+          "team": "SAS",
+          "rating": 22.030481099846746
+        },
+        {
+          "player_id": 6515,
+          "name": "Scottie Barnes",
+          "team": "TOR",
+          "rating": 16.138933701195818
+        },
+        {
+          "player_id": 6420,
+          "name": "Jaden McDaniels",
+          "team": "MIN",
+          "rating": 15.11018135106783
+        },
+        {
+          "player_id": 10290,
+          "name": "Stephon Castle",
+          "team": "SAS",
+          "rating": 15.024718529693796
+        },
+        {
+          "player_id": 6580,
+          "name": "Ayo Dosunmu",
+          "team": "MIN",
+          "rating": 15.019764929545026
         }
       ]
     }
