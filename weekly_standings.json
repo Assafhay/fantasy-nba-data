@@ -3,7 +3,7 @@
     "league_id": "14625",
     "league_name": "Domination League",
     "season": "2026",
-    "generated_at": "2026-11-30T08:25:34.960642Z",
+    "generated_at": "2026-12-14T08:25:23.486875Z",
     "source": "Yahoo matchup pages (league sync bookmarklet)"
   },
   "weeks": {
@@ -1801,6 +1801,306 @@
           "team_name": "Sektzia Shefel",
           "wins": 0,
           "losses": 6,
+          "ties": 0.0,
+          "points": 0.0,
+          "pct": 0.0
+        }
+      ]
+    },
+    "7": {
+      "yahoo_standings": [
+        {
+          "rank": 1,
+          "team_key": "478.l.14625.t.1",
+          "team_name": "Maccabi Heat Haifa",
+          "wins": 48,
+          "losses": 14,
+          "ties": 1,
+          "pct": 0.7741935483870968,
+          "pct_str": ".774",
+          "gb": 0.0
+        },
+        {
+          "rank": 2,
+          "team_key": "478.l.14625.t.4",
+          "team_name": "Clowney Nico",
+          "wins": 41,
+          "losses": 21,
+          "ties": 1,
+          "pct": 0.6612903225806451,
+          "pct_str": ".661",
+          "gb": 7.0
+        },
+        {
+          "rank": 3,
+          "team_key": "478.l.14625.t.13",
+          "team_name": "Werder bremen",
+          "wins": 40,
+          "losses": 23,
+          "ties": 0,
+          "pct": 0.6349206349206349,
+          "pct_str": ".635",
+          "gb": 8.5
+        },
+        {
+          "rank": 4,
+          "team_key": "478.l.14625.t.3",
+          "team_name": "Cleveland Rocks!",
+          "wins": 38,
+          "losses": 25,
+          "ties": 0,
+          "pct": 0.6031746031746031,
+          "pct_str": ".603",
+          "gb": 10.5
+        },
+        {
+          "rank": 5,
+          "team_key": "478.l.14625.t.11",
+          "team_name": "The Glove",
+          "wins": 38,
+          "losses": 25,
+          "ties": 0,
+          "pct": 0.6031746031746031,
+          "pct_str": ".603",
+          "gb": 10.5
+        },
+        {
+          "rank": 6,
+          "team_key": "478.l.14625.t.5",
+          "team_name": "Dirk Dirk",
+          "wins": 31,
+          "losses": 31,
+          "ties": 1,
+          "pct": 0.5,
+          "pct_str": ".500",
+          "gb": 17.0
+        },
+        {
+          "rank": 7,
+          "team_key": "478.l.14625.t.2",
+          "team_name": "Baked Zucchini\u2019s",
+          "wins": 30,
+          "losses": 31,
+          "ties": 2,
+          "pct": 0.4918032786885246,
+          "pct_str": ".492",
+          "gb": 17.5
+        },
+        {
+          "rank": 8,
+          "team_key": "478.l.14625.t.14",
+          "team_name": "Why Not",
+          "wins": 29,
+          "losses": 32,
+          "ties": 2,
+          "pct": 0.47540983606557374,
+          "pct_str": ".475",
+          "gb": 18.5
+        },
+        {
+          "rank": 9,
+          "team_key": "478.l.14625.t.7",
+          "team_name": "James of Thrones",
+          "wins": 26,
+          "losses": 37,
+          "ties": 0,
+          "pct": 0.4126984126984127,
+          "pct_str": ".413",
+          "gb": 22.5
+        },
+        {
+          "rank": 10,
+          "team_key": "478.l.14625.t.12",
+          "team_name": "Uncle Drew",
+          "wins": 25,
+          "losses": 38,
+          "ties": 0,
+          "pct": 0.3968253968253968,
+          "pct_str": ".397",
+          "gb": 23.5
+        },
+        {
+          "rank": 11,
+          "team_key": "478.l.14625.t.6",
+          "team_name": "Foxy Fox",
+          "wins": 23,
+          "losses": 37,
+          "ties": 3,
+          "pct": 0.38333333333333336,
+          "pct_str": ".383",
+          "gb": 24.0
+        },
+        {
+          "rank": 12,
+          "team_key": "478.l.14625.t.9",
+          "team_name": "SeGA Statums",
+          "wins": 22,
+          "losses": 37,
+          "ties": 4,
+          "pct": 0.3728813559322034,
+          "pct_str": ".373",
+          "gb": 24.5
+        },
+        {
+          "rank": 13,
+          "team_key": "478.l.14625.t.8",
+          "team_name": "Kligers",
+          "wins": 23,
+          "losses": 40,
+          "ties": 0,
+          "pct": 0.36507936507936506,
+          "pct_str": ".365",
+          "gb": 25.5
+        },
+        {
+          "rank": 14,
+          "team_key": "478.l.14625.t.10",
+          "team_name": "Sektzia Shefel",
+          "wins": 20,
+          "losses": 43,
+          "ties": 0,
+          "pct": 0.31746031746031744,
+          "pct_str": ".317",
+          "gb": 28.5
+        }
+      ],
+      "matchup_standings": [
+        {
+          "rank": 1,
+          "team_key": "478.l.14625.t.1",
+          "team_name": "Maccabi Heat Haifa",
+          "wins": 6,
+          "losses": 0,
+          "ties": 1.0,
+          "points": 6.5,
+          "pct": 0.9285714285714286
+        },
+        {
+          "rank": 2,
+          "team_key": "478.l.14625.t.13",
+          "team_name": "Werder bremen",
+          "wins": 6,
+          "losses": 1,
+          "ties": 0.0,
+          "points": 6.0,
+          "pct": 0.8571428571428571
+        },
+        {
+          "rank": 3,
+          "team_key": "478.l.14625.t.4",
+          "team_name": "Clowney Nico",
+          "wins": 5,
+          "losses": 2,
+          "ties": 0.0,
+          "points": 5.0,
+          "pct": 0.7142857142857143
+        },
+        {
+          "rank": 4,
+          "team_key": "478.l.14625.t.11",
+          "team_name": "The Glove",
+          "wins": 5,
+          "losses": 2,
+          "ties": 0.0,
+          "points": 5.0,
+          "pct": 0.7142857142857143
+        },
+        {
+          "rank": 5,
+          "team_key": "478.l.14625.t.3",
+          "team_name": "Cleveland Rocks!",
+          "wins": 4,
+          "losses": 3,
+          "ties": 0.0,
+          "points": 4.0,
+          "pct": 0.5714285714285714
+        },
+        {
+          "rank": 6,
+          "team_key": "478.l.14625.t.5",
+          "team_name": "Dirk Dirk",
+          "wins": 4,
+          "losses": 3,
+          "ties": 0.0,
+          "points": 4.0,
+          "pct": 0.5714285714285714
+        },
+        {
+          "rank": 7,
+          "team_key": "478.l.14625.t.14",
+          "team_name": "Why Not",
+          "wins": 3,
+          "losses": 3,
+          "ties": 1.0,
+          "points": 3.5,
+          "pct": 0.5
+        },
+        {
+          "rank": 8,
+          "team_key": "478.l.14625.t.2",
+          "team_name": "Baked Zucchini\u2019s",
+          "wins": 3,
+          "losses": 4,
+          "ties": 0.0,
+          "points": 3.0,
+          "pct": 0.42857142857142855
+        },
+        {
+          "rank": 9,
+          "team_key": "478.l.14625.t.7",
+          "team_name": "James of Thrones",
+          "wins": 3,
+          "losses": 4,
+          "ties": 0.0,
+          "points": 3.0,
+          "pct": 0.42857142857142855
+        },
+        {
+          "rank": 10,
+          "team_key": "478.l.14625.t.6",
+          "team_name": "Foxy Fox",
+          "wins": 2,
+          "losses": 4,
+          "ties": 1.0,
+          "points": 2.5,
+          "pct": 0.35714285714285715
+        },
+        {
+          "rank": 11,
+          "team_key": "478.l.14625.t.9",
+          "team_name": "SeGA Statums",
+          "wins": 1,
+          "losses": 3,
+          "ties": 3.0,
+          "points": 2.5,
+          "pct": 0.35714285714285715
+        },
+        {
+          "rank": 12,
+          "team_key": "478.l.14625.t.8",
+          "team_name": "Kligers",
+          "wins": 2,
+          "losses": 5,
+          "ties": 0.0,
+          "points": 2.0,
+          "pct": 0.2857142857142857
+        },
+        {
+          "rank": 13,
+          "team_key": "478.l.14625.t.12",
+          "team_name": "Uncle Drew",
+          "wins": 2,
+          "losses": 5,
+          "ties": 0.0,
+          "points": 2.0,
+          "pct": 0.2857142857142857
+        },
+        {
+          "rank": 14,
+          "team_key": "478.l.14625.t.10",
+          "team_name": "Sektzia Shefel",
+          "wins": 0,
+          "losses": 7,
           "ties": 0.0,
           "points": 0.0,
           "pct": 0.0
